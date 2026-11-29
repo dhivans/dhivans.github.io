@@ -6,7 +6,7 @@ category: "electrical-components"
 price: "From £4"
 image: "https://m.media-amazon.com/images/I/31NxmjwC4IL.jpg"
 featured: false
-sales_30d: 1
+sales_30d: 0
 badge: ""
 tags: ['usb', 'cable']
 specs:

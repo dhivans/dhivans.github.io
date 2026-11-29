@@ -16,13 +16,13 @@ related:
 variants:
   - label: "Black, 30M"
     asin: "B0DNNLMV1G"
-    price: "£5.95"
+    price: "£6.02"
     url: "https://www.amazon.co.uk/dp/B0DNNLMV1G?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/41Y6qK2VIUL.jpg"
     stock: 1
   - label: "Blue, 30M"
     asin: "B0DNNMN9BV"
-    price: "£5.95"
+    price: "£6.02"
     url: "https://www.amazon.co.uk/dp/B0DNNMN9BV?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/31rYEMWahVL.jpg"
     stock: 1
@@ -34,7 +34,7 @@ variants:
     stock: 1
   - label: "Red, 30M"
     asin: "B0DNNJNFB2"
-    price: "£5.95"
+    price: "£6.02"
     url: "https://www.amazon.co.uk/dp/B0DNNJNFB2?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/41ujDYvpgAL.jpg"
     stock: 1
@@ -58,25 +58,25 @@ variants:
     stock: 1
   - label: "Blue, 100M"
     asin: "B0DNNMZXGS"
-    price: "£6.25"
+    price: "£6.33"
     url: "https://www.amazon.co.uk/dp/B0DNNMZXGS?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/41Y6qK2VIUL.jpg"
     stock: 1
   - label: "Green, 100M"
     asin: "B0DNNLY9S3"
-    price: "£6.19"
+    price: "£6.27"
     url: "https://www.amazon.co.uk/dp/B0DNNLY9S3?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/41Y6qK2VIUL.jpg"
     stock: 1
   - label: "Red, 100M"
     asin: "B0DNNM482Y"
-    price: "£6.23"
+    price: "£6.31"
     url: "https://www.amazon.co.uk/dp/B0DNNM482Y?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/41Y6qK2VIUL.jpg"
     stock: 1
   - label: "White, 100M"
     asin: "B0DNNLP5VL"
-    price: "£6.22"
+    price: "£6.30"
     url: "https://www.amazon.co.uk/dp/B0DNNLP5VL?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/41Y6qK2VIUL.jpg"
     stock: 1

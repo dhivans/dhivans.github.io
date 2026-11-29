@@ -95,19 +95,19 @@ variants:
     stock: 1
   - label: "10kOhm, 1"
     asin: "B0DRW4XDNF"
-    price: "£3.12"
+    price: "£3.18"
     url: "https://www.amazon.co.uk/dp/B0DRW4XDNF?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/51YBLCsi2UL.jpg"
     stock: 1
   - label: "10kOhm, 3"
     asin: "B0DRW2JCRV"
-    price: "£4.21"
+    price: "£4.30"
     url: "https://www.amazon.co.uk/dp/B0DRW2JCRV?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/51hqr24ERFL.jpg"
     stock: 1
   - label: "10kOhm, 5"
     asin: "B0DRW5CDSB"
-    price: "£5.18"
+    price: "£5.60"
     url: "https://www.amazon.co.uk/dp/B0DRW5CDSB?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/61OjAn3fvVL.jpg"
     stock: 1
