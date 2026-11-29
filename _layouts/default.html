@@ -97,6 +97,9 @@
     </script>
 
     {%- include kit-cart.html -%}
+    {%- if jekyll.environment == 'production' and site.google_analytics -%}
+      {%- include cookie-banner.html -%}
+    {%- endif -%}
 
   </body>
 

@@ -1,0 +1,52 @@
+{%- comment -%}
+  Asks before any analytics cookie is set (google-analytics.html loads
+  Google Analytics only on "yes"). "Cookie settings" on the privacy page
+  reopens it. Shown only where analytics is on (production).
+{%- endcomment -%}
+<div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookies" hidden>
+  <p>Can we use analytics cookies to count visits and see which pages help? Nothing else, and no ads.
+    <a href="{{ '/privacy/' | relative_url }}">Privacy notice</a></p>
+  <div class="cookie-banner-buttons">
+    <button type="button" data-cookies="yes">Accept</button>
+    <button type="button" data-cookies="no">Reject</button>
+  </div>
+</div>
+<style>
+  .cookie-banner { position: fixed; left: 1rem; right: 1rem; bottom: 1rem; z-index: 1000; max-width: 34rem;
+    margin: 0 auto; padding: 1rem; background: #fff; color: #111; border: 1px solid #ccc; border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .15); font-size: .95rem; }
+  .cookie-banner p { margin: 0 0 .75rem; }
+  .cookie-banner-buttons { display: flex; gap: .5rem; }
+  .cookie-banner-buttons button { flex: 1; padding: .6rem; border-radius: 6px; border: 1px solid #111;
+    background: #fff; color: #111; font: inherit; cursor: pointer; }
+  .cookie-banner-buttons button[data-cookies="yes"] { background: #111; color: #fff; }
+</style>
+<script>
+  (function () {
+    var banner = document.getElementById("cookie-banner");
+    function save(value) {
+      try { window.localStorage.setItem("dst-cookies", value); } catch (e) {}
+    }
+    function clearAnalyticsCookies() {
+      document.cookie.split(";").forEach(function (c) {
+        var name = c.split("=")[0].trim();
+        if (name.indexOf("_ga") === 0) {
+          var host = location.hostname.replace(/^www\./, "");
+          ["", "; domain=" + host, "; domain=." + host].forEach(function (d) {
+            document.cookie = name + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/" + d;
+          });
+        }
+      });
+    }
+    banner.addEventListener("click", function (e) {
+      var value = e.target.getAttribute("data-cookies");
+      if (!value) return;
+      save(value);
+      banner.hidden = true;
+      if (value === "yes" && window.dstCookies) window.dstCookies.load();
+      if (value === "no") clearAnalyticsCookies();
+    });
+    window.dstCookieSettings = function () { banner.hidden = false; };
+    if (!window.dstCookies || !window.dstCookies.choice) banner.hidden = false;
+  })();
+</script>

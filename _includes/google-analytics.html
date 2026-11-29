@@ -1,7 +1,24 @@
-<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', '{{ site.google_analytics }}');
+  // Google Analytics loads only after a visitor says yes on the cookie
+  // banner (cookie-banner.html); no choice or "no" means no analytics
+  // cookies (PECR). The choice is kept in this browser only.
+  (function () {
+    var id = "{{ site.google_analytics }}";
+    function load() {
+      if (window.__dstAnalytics) return;
+      window.__dstAnalytics = true;
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id=" + id;
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag("js", new Date());
+      window.gtag("config", id);
+    }
+    var choice = null;
+    try { choice = window.localStorage.getItem("dst-cookies"); } catch (e) {}
+    if (choice === "yes") load();
+    window.dstCookies = { choice: choice, load: load };
+  })();
 </script>

@@ -4,7 +4,7 @@ title: Privacy notice
 permalink: /privacy/
 ---
 
-*Last updated: 28 November 2026*
+*Last updated: 29 November 2026*
 
 This notice explains what personal information DhivanSTech Ltd collects, why, and what you can do about it.
 
@@ -24,7 +24,7 @@ DhivanSTech Ltd ("DST", "we") sells electronics components and test equipment on
 
 **If you supply us or work with us**, we keep your business contact details and our correspondence.
 
-**If you visit this website**, we don't use analytics or advertising cookies, and we don't ask you to sign up for anything. The kit list on the shop pages is saved only in your own browser and is never sent to us. The site is hosted by GitHub, which keeps standard server logs (such as IP addresses) to run and protect its service.
+**If you visit this website**, we ask first. Only if you click Accept on the cookie banner do we use Google Analytics, which sets cookies to count visits and show which pages are read (Google receives your IP address and device details; we see only totals, never who you are). If you click Reject, or choose nothing, no analytics cookies are set. We don't use advertising cookies, and we don't ask you to sign up for anything. Your choice is saved in your own browser; change it any time: <a href="#" onclick="window.dstCookieSettings && window.dstCookieSettings(); return false;">Cookie settings</a>. The kit list on the shop pages is saved only in your own browser and is never sent to us. The site is hosted by GitHub, which keeps standard server logs (such as IP addresses) to run and protect its service.
 
 ## Why we use it
 
@@ -32,17 +32,19 @@ DhivanSTech Ltd ("DST", "we") sells electronics components and test equipment on
 - To see which areas we sell to, from the town, county and postcode only (our legitimate interests).
 - To keep accounting and tax records (because the law requires it).
 - To run the business with our suppliers and partners (our legitimate interests).
+- To see how this website is used, only if you accept analytics cookies (your consent).
 
 We don't sell your information, and we don't use it for marketing.
 
 ## Who we share it with
 
-Only the services we need to do the above: Amazon (which runs the shop, delivery and returns), couriers, our bank and accounting tools, and HMRC when the law requires. Some of these companies process data outside the UK; where they do, they use the safeguards UK data protection law requires.
+Only the services we need to do the above: Amazon (which runs the shop, delivery and returns), couriers, our bank and accounting tools, HMRC when the law requires, and Google (website analytics, only if you accept cookies). Some of these companies process data outside the UK; where they do, they use the safeguards UK data protection law requires.
 
 ## How long we keep it
 
 - Order, accounting and tax records: 6 years after the end of the financial year they belong to, as the law requires.
 - Emails and messages: as long as needed to deal with them, and no more than 2 years after.
+- Website analytics (if you accepted): Google keeps it for up to 14 months.
 
 ## Your rights
 
