@@ -4,7 +4,7 @@ title: "DST ESP32-WROOM-32E Development Board, 38-Pin, USB-C, CP2102"
 description: "" # TODO: add description
 category: "electrical-components"
 price: "£10.99"
-stock: 1
+stock: 0
 amazon_url: "https://www.amazon.co.uk/dp/B0HT72Q4WM?tag=dhivanstech-20"
 asin: "B0HT72Q4WM"
 image: "https://m.media-amazon.com/images/I/41temoQQFlL.jpg"
