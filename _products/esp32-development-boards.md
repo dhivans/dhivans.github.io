@@ -6,12 +6,12 @@ category: "electrical-components"
 price: "From £9.89"
 image: "https://m.media-amazon.com/images/I/41edbf6EvFL.jpg"
 images:
-  - "https://m.media-amazon.com/images/I/51PnDDJHYzL.jpg"
-  - "https://m.media-amazon.com/images/I/61GIBHXfNgL.jpg"
-  - "https://m.media-amazon.com/images/I/615GSwQnqcL.jpg"
-  - "https://m.media-amazon.com/images/I/61AGm5wCn1L.jpg"
+  - "https://m.media-amazon.com/images/I/71mK9wJmYML.jpg"
+  - "https://m.media-amazon.com/images/I/81IIbbfDDJL.jpg"
+  - "https://m.media-amazon.com/images/I/616FinfGm3L.jpg"
+  - "https://m.media-amazon.com/images/I/71eqYqlcurL.jpg"
 featured: false
-sales_30d: 64
+sales_30d: 65
 badge: ""
 tags: ['esp32', 'microcontroller']
 related:
@@ -24,8 +24,8 @@ variants:
     asin: "B0DJPZHZ1X"
     price: "£10.99"
     url: "https://www.amazon.co.uk/dp/B0DJPZHZ1X?tag=dhivanstech-20"
-    image: "https://m.media-amazon.com/images/I/41edbf6EvFL.jpg"
-    stock: 71
+    image: "https://m.media-amazon.com/images/I/41S73ibyWcL.jpg"
+    stock: 70
     specs:
       connectivity: "Wi-Fi 802.11 b/g/n (2.4GHz) + Bluetooth v4.2 (BR/EDR + BLE)"
       supply_voltage: "5V (USB) / 3.3V logic"

@@ -5,6 +5,10 @@ description: "A breadboard is an essential tool for prototyping and testing elec
 category: "electrical-components"
 price: "From £4.99"
 image: "https://m.media-amazon.com/images/I/3158P4rLkFL.jpg"
+images:
+  - "https://m.media-amazon.com/images/I/71RPxEQahRL.jpg"
+  - "https://m.media-amazon.com/images/I/71+rErtoIKL.jpg"
+  - "https://m.media-amazon.com/images/I/718B2YIjM4L.jpg"
 featured: false
 sales_30d: 53
 badge: ""
@@ -18,8 +22,8 @@ variants:
     asin: "B0DLYTCS3J"
     price: "£4.99"
     url: "https://www.amazon.co.uk/dp/B0DLYTCS3J?tag=dhivanstech-20"
-    image: "https://m.media-amazon.com/images/I/414gncnd+JL.jpg"
-    stock: 440
+    image: "https://m.media-amazon.com/images/I/41KhvYaLLqL.jpg"
+    stock: 438
     specs:
       size: "Half-size"
       piece_count: 1
@@ -31,7 +35,7 @@ variants:
     price: "£5.99"
     url: "https://www.amazon.co.uk/dp/B0DLYXPZ17?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/3158P4rLkFL.jpg"
-    stock: 465
+    stock: 464
     specs:
       size: "Full-size"
       piece_count: 1
@@ -42,7 +46,7 @@ variants:
     asin: "B0DSGJZ1XN"
     price: "£9.99"
     url: "https://www.amazon.co.uk/dp/B0DSGJZ1XN?tag=dhivanstech-20"
-    image: "https://m.media-amazon.com/images/I/414gncnd+JL.jpg"
+    image: "https://m.media-amazon.com/images/I/41aARJJuy7L.jpg"
     stock: 11
     specs:
       size: "Half-size"
@@ -54,7 +58,7 @@ variants:
     asin: "B0DSJSNM61"
     price: "£14.99"
     url: "https://www.amazon.co.uk/dp/B0DSJSNM61?tag=dhivanstech-20"
-    image: "https://m.media-amazon.com/images/I/3158P4rLkFL.jpg"
+    image: "https://m.media-amazon.com/images/I/41swj1AobtL.jpg"
     stock: 20
     specs:
       size: "Full-size"

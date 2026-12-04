@@ -7,12 +7,12 @@ price: "£30.00"
 stock: 0
 amazon_url: "https://www.amazon.co.uk/dp/B0HDZX3ML2?tag=dhivanstech-20"
 asin: "B0HDZX3ML2"
-image: "https://m.media-amazon.com/images/I/41edbf6EvFL.jpg"
+image: "https://m.media-amazon.com/images/I/41S73ibyWcL.jpg"
 images:
-  - "https://m.media-amazon.com/images/I/51PnDDJHYzL.jpg"
-  - "https://m.media-amazon.com/images/I/61GIBHXfNgL.jpg"
-  - "https://m.media-amazon.com/images/I/61AGm5wCn1L.jpg"
-  - "https://m.media-amazon.com/images/I/615GSwQnqcL.jpg"
+  - "https://m.media-amazon.com/images/I/71mK9wJmYML.jpg"
+  - "https://m.media-amazon.com/images/I/81IIbbfDDJL.jpg"
+  - "https://m.media-amazon.com/images/I/616FinfGm3L.jpg"
+  - "https://m.media-amazon.com/images/I/71oqFW-2NfL.jpg"
 featured: false
 sales_30d: 0
 badge: ""
