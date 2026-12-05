@@ -11,7 +11,7 @@ images:
   - "https://m.media-amazon.com/images/I/71wn+WhoHOL.jpg"
   - "https://m.media-amazon.com/images/I/71uvEkeAI6L.jpg"
 featured: false
-sales_30d: 9
+sales_30d: 12
 badge: ""
 tags: ['oled']
 specs:
@@ -28,13 +28,13 @@ variants:
     price: "£6.80"
     url: "https://www.amazon.co.uk/dp/B0F2ZGGHVG?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/41YIoPhHQxL.jpg"
-    stock: 2
+    stock: 1
   - label: "1, White, 0.96'"
     asin: "B0F2ZFMPR6"
     price: "£8.99"
     url: "https://www.amazon.co.uk/dp/B0F2ZFMPR6?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/41K8MP5u6VL.jpg"
-    stock: 40
+    stock: 39
   - label: "1, Yellow, 0.96'"
     asin: "B0F2ZFZWVW"
     price: "£4.99"
@@ -52,7 +52,7 @@ variants:
     price: "£12.99"
     url: "https://www.amazon.co.uk/dp/B0F2ZD243Y?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/41gNWDCDMTL.jpg"
-    stock: 10
+    stock: 9
   - label: "3, Yellow, 0.96'"
     asin: "B0F2ZF916M"
     price: "£12.99"

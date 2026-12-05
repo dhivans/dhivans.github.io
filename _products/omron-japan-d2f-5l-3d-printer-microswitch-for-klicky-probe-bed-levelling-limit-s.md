@@ -6,7 +6,10 @@ category: "electrical-components"
 price: "From £8.00"
 image: "https://m.media-amazon.com/images/I/31JB4jBGnQL.jpg"
 images:
-  - "https://m.media-amazon.com/images/I/31Kn8BYdz6L.jpg"
+  - "https://m.media-amazon.com/images/I/71V53jQq3KL.jpg"
+  - "https://m.media-amazon.com/images/I/61ir8pXRbNL.jpg"
+  - "https://m.media-amazon.com/images/I/61b3KoJ-rPL.jpg"
+  - "https://m.media-amazon.com/images/I/61vxX+Eq3UL.jpg"
 featured: false
 sales_30d: 9
 badge: ""
@@ -26,27 +29,27 @@ datasheet_url: "https://omronfs.omron.com/en_US/ecb/products/pdf/en-d2f.pdf"
 variants:
   - label: "1 Pack"
     asin: "B0DBGPD14M"
-    price: "£5.29"
+    price: "£4.80"
     url: "https://www.amazon.co.uk/dp/B0DBGPD14M?tag=dhivanstech-20"
-    image: "https://m.media-amazon.com/images/I/31JB4jBGnQL.jpg"
+    image: "https://m.media-amazon.com/images/I/41HN7t95PgL.jpg"
     stock: 47
   - label: "3 Pack"
     asin: "B0DBGNPKVC"
     price: "£8.99"
     url: "https://www.amazon.co.uk/dp/B0DBGNPKVC?tag=dhivanstech-20"
-    image: "https://m.media-amazon.com/images/I/31JB4jBGnQL.jpg"
+    image: "https://m.media-amazon.com/images/I/4107sd4MzoL.jpg"
     stock: 33
   - label: "5 Pack"
     asin: "B0DBGPT1XR"
     price: "£9.60"
     url: "https://www.amazon.co.uk/dp/B0DBGPT1XR?tag=dhivanstech-20"
-    image: "https://m.media-amazon.com/images/I/31JB4jBGnQL.jpg"
+    image: "https://m.media-amazon.com/images/I/41HN7t95PgL.jpg"
     stock: 0
   - label: "10 Pack"
     asin: "B0DBGPFZ4F"
     price: "£14.40"
     url: "https://www.amazon.co.uk/dp/B0DBGPFZ4F?tag=dhivanstech-20"
-    image: "https://m.media-amazon.com/images/I/31JB4jBGnQL.jpg"
+    image: "https://m.media-amazon.com/images/I/41HN7t95PgL.jpg"
     stock: 0
 ---
 Microswitches are indispensable components in 3D printing, ensuring precise and reliable operation. These compact switches are utilised for various functions, such as klicky probe bed levelling, limit switches, and filament sensors. Their high sensitivity and durability make them ideal for detecting minute movements and positions within the intricate mechanisms of a 3D printer. Beyond their application in additive manufacturing, microswitches also find use in mouse repairs, enabling seamless clicking and scrolling experiences. Offering a long service life and consistent performance, these versatile switches contribute to the smooth functioning of both cutting-edge technology and everyday devices. Whether you're a 3D printing enthusiast or a repair technician, having a reliable supply of microswitches on hand is essential for maintaining optimal equipment operation.
