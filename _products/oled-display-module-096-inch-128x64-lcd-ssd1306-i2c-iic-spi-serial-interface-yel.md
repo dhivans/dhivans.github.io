@@ -11,7 +11,7 @@ images:
   - "https://m.media-amazon.com/images/I/71wn+WhoHOL.jpg"
   - "https://m.media-amazon.com/images/I/71uvEkeAI6L.jpg"
 featured: false
-sales_30d: 12
+sales_30d: 13
 badge: ""
 tags: ['oled']
 specs:
@@ -52,7 +52,7 @@ variants:
     price: "£12.99"
     url: "https://www.amazon.co.uk/dp/B0F2ZD243Y?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/41gNWDCDMTL.jpg"
-    stock: 9
+    stock: 8
   - label: "3, Yellow, 0.96'"
     asin: "B0F2ZF916M"
     price: "£12.99"

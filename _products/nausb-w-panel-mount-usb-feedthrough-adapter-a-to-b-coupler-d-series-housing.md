@@ -9,8 +9,10 @@ amazon_url: "https://www.amazon.co.uk/dp/B0FRZFZG45?tag=dhivanstech-20"
 asin: "B0FRZFZG45"
 image: "https://m.media-amazon.com/images/I/51SXJHQWddL.jpg"
 images:
-  - "https://m.media-amazon.com/images/I/51IljjjEtqL.jpg"
-  - "https://m.media-amazon.com/images/I/31ryzJ7KtPL.jpg"
+  - "https://m.media-amazon.com/images/I/61pYxtjZroL.jpg"
+  - "https://m.media-amazon.com/images/I/71sADjrZ56L.jpg"
+  - "https://m.media-amazon.com/images/I/61iqoTc9cQL.jpg"
+  - "https://m.media-amazon.com/images/I/61+BbQzkq9L.jpg"
 featured: false
 sales_30d: 6
 badge: ""
@@ -23,4 +25,4 @@ related:
   - B0FRZCTG8X
   - B0FRZDCQRP
 ---
-Introducing the NAUSB-W, a professional-grade panel-mount USB feedthrough adapter that brings reliability and convenience to your connectivity needs. This robust adapter features a USB A to USB B coupler housed in trusted D-series enclosure, providing a secure and shielded connection solution for your audio, broadcast, or industrial applications. The precision-engineered design allows for seamless panel or rack integration, making it perfect for permanent installations where dependable USB connections are crucial. With its rugged metal housing and professional mounting system, this adapter ensures stable connections even in demanding environments. The standardised D-series form factor makes installation straightforward, while the high-quality construction maintains signal integrity across the connection. Whether you're setting up a recording studio, broadcast facility, or industrial control system, this USB feedthrough adapter delivers the professional-grade performance and durability required for mission-critical applications.
+USB 2.0 feedthrough in the standard D-size panel housing. One side is a USB-A socket and the other a USB-B socket; the insert is reversible, so either can face the front. Plug a USB-A device or cable into the A side and a USB A-to-B cable into the B side. Nickel-plated zinc shell, gold-plated contacts, over 1,000 plug cycles. In the box: 1 panel feedthrough.
