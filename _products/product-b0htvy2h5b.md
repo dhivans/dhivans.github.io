@@ -7,7 +7,7 @@ price: "£7.99"
 stock: 1
 amazon_url: "https://www.amazon.co.uk/dp/B0HTVY2H5B?tag=dhivanstech-20"
 asin: "B0HTVY2H5B"
-image: ""
+image: "https://m.media-amazon.com/images/I/31mS7P7jXqL.jpg"
 images:
   - "https://m.media-amazon.com/images/I/61ECIg83gYL.jpg"
   - "https://m.media-amazon.com/images/I/61bo5vtVlWL.jpg"

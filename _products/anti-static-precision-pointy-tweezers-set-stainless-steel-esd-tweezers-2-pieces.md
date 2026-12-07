@@ -14,7 +14,7 @@ images:
   - "https://m.media-amazon.com/images/I/61YqShK3wGL.jpg"
   - "https://m.media-amazon.com/images/I/61fxQNnsJtL.jpg"
 featured: false
-sales_30d: 12
+sales_30d: 11
 badge: ""
 tags: ['tweezers']
 specs:
