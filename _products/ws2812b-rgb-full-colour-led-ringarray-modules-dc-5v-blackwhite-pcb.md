@@ -6,7 +6,7 @@ category: "electrical-components"
 price: "From £1.99"
 image: "https://m.media-amazon.com/images/I/51m+4R4rPiL.jpg"
 featured: false
-sales_30d: 3
+sales_30d: 4
 badge: ""
 tags: ['ws2812b', 'led']
 specs:
@@ -53,6 +53,6 @@ variants:
     price: "£6.29"
     url: "https://www.amazon.co.uk/dp/B0DKLQDN4D?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/41XwFnusbsL.jpg"
-    stock: 7
+    stock: 6
 ---
 WS2812B addressable RGB LED module on a rigid black PCB. 1 Pixel. 5 V DC, one data wire, chain boards DO to DI. Works with Arduino, ESP32 and Raspberry Pi Pico (FastLED, Adafruit NeoPixel).

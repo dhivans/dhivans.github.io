@@ -44,7 +44,7 @@ variants:
     price: "£12.62"
     url: "https://www.amazon.co.uk/dp/B0DNNQQGND?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/41Tc+GeggyL.jpg"
-    stock: 35
+    stock: 34
   - label: "White, 16"
     asin: "B0DNNQ6Y13"
     price: "£8.99"

@@ -11,7 +11,7 @@ images:
   - "https://m.media-amazon.com/images/I/616FinfGm3L.jpg"
   - "https://m.media-amazon.com/images/I/71eqYqlcurL.jpg"
 featured: false
-sales_30d: 59
+sales_30d: 58
 badge: ""
 tags: ['esp32', 'microcontroller']
 related:

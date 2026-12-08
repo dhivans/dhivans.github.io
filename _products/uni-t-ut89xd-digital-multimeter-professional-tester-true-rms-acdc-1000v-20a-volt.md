@@ -9,7 +9,7 @@ amazon_url: "https://www.amazon.co.uk/dp/B08P55R959?tag=dhivanstech-20"
 asin: "B08P55R959"
 image: "https://m.media-amazon.com/images/I/41mc-EcnsaL.jpg"
 featured: false
-sales_30d: 3
+sales_30d: 2
 badge: ""
 tags: ['multimeter']
 specs:
