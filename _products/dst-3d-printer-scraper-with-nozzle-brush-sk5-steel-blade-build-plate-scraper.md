@@ -4,7 +4,7 @@ title: "DST 3D Printer Scraper with Nozzle Brush, SK5 Steel Blade Build Plate Sc
 description: "" # TODO: add description
 category: "tools"
 price: "£8.99"
-stock: 0
+stock: 1
 amazon_url: "https://www.amazon.co.uk/dp/B0HTVPMTKF?tag=dhivanstech-20"
 asin: "B0HTVPMTKF"
 image: "https://m.media-amazon.com/images/I/31n8CN6XnLL.jpg"

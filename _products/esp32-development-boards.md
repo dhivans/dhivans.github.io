@@ -6,12 +6,12 @@ category: "electrical-components"
 price: "From £9.89"
 image: "https://m.media-amazon.com/images/I/41edbf6EvFL.jpg"
 images:
-  - "https://m.media-amazon.com/images/I/71mK9wJmYML.jpg"
-  - "https://m.media-amazon.com/images/I/81IIbbfDDJL.jpg"
-  - "https://m.media-amazon.com/images/I/616FinfGm3L.jpg"
-  - "https://m.media-amazon.com/images/I/71eqYqlcurL.jpg"
+  - "https://m.media-amazon.com/images/I/51PnDDJHYzL.jpg"
+  - "https://m.media-amazon.com/images/I/61GIBHXfNgL.jpg"
+  - "https://m.media-amazon.com/images/I/615GSwQnqcL.jpg"
+  - "https://m.media-amazon.com/images/I/61AGm5wCn1L.jpg"
 featured: false
-sales_30d: 58
+sales_30d: 55
 badge: ""
 tags: ['esp32', 'microcontroller']
 related:
@@ -25,7 +25,7 @@ variants:
     price: "£10.99"
     url: "https://www.amazon.co.uk/dp/B0DJPZHZ1X?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/41S73ibyWcL.jpg"
-    stock: 64
+    stock: 1
     specs:
       connectivity: "Wi-Fi 802.11 b/g/n (2.4GHz) + Bluetooth v4.2 (BR/EDR + BLE)"
       supply_voltage: "5V (USB) / 3.3V logic"
@@ -39,6 +39,6 @@ variants:
     price: "£12.99"
     url: "https://www.amazon.co.uk/dp/B0DDL7WNZX?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/515uvjqBzkL.jpg"
-    stock: 0
+    stock: 1
 ---
 The ESP32 WROOM-32 is a versatile development board that combines Wi-Fi, Bluetooth, and Bluetooth Low Energy (BLE) capabilities, making it suitable for a wide range of applications. From low-power sensor networks to demanding tasks like voice encoding, music streaming, and MP3 decoding, this powerful board offers a comprehensive solution. With its robust features and flexibility, the ESP32 WROOM-32 is an excellent choice for developers seeking to create innovative projects.

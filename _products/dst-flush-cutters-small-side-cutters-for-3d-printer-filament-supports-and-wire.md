@@ -4,7 +4,7 @@ title: "DST Flush Cutters, Small Side Cutters for 3D Printer Filament, Supports 
 description: "" # TODO: add description
 category: "mechanical-components"
 price: "£6.99"
-stock: 0
+stock: 1
 amazon_url: "https://www.amazon.co.uk/dp/B0HTVLQMNG?tag=dhivanstech-20"
 asin: "B0HTVLQMNG"
 image: "https://m.media-amazon.com/images/I/31g6YZVsS3L.jpg"

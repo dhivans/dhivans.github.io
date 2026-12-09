@@ -4,7 +4,7 @@ title: "DST 3D Printer Nozzle Cleaning Needles, 10 Stainless Steel Needles in 5 
 description: "" # TODO: add description
 category: "electrical-components"
 price: "£5.99"
-stock: 0
+stock: 1
 amazon_url: "https://www.amazon.co.uk/dp/B0HTVQMC8R?tag=dhivanstech-20"
 asin: "B0HTVQMC8R"
 image: "https://m.media-amazon.com/images/I/41qJ15VmW9L.jpg"
