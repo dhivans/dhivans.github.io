@@ -4,7 +4,7 @@ title: "DST 5:1 Heat Shrink Tubing 8mm, Adhesive Lined, 2m Black, Dual Wall Wate
 description: "" # TODO: add description
 category: "electrical-components"
 price: "£7.99"
-stock: 1
+stock: 0
 amazon_url: "https://www.amazon.co.uk/dp/B0HTZYL43W?tag=dhivanstech-20"
 asin: "B0HTZYL43W"
 image: "https://m.media-amazon.com/images/I/41Op6kHSgWL.jpg"

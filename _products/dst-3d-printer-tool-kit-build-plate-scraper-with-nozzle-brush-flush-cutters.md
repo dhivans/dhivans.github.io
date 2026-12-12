@@ -4,7 +4,7 @@ title: "DST 3D Printer Tool Kit, Build Plate Scraper with Nozzle Brush, Flush Cu
 description: "" # TODO: add description
 category: "tools"
 price: "£19.99"
-stock: 1
+stock: 0
 amazon_url: "https://www.amazon.co.uk/dp/B0HTVQNYYT?tag=dhivanstech-20"
 asin: "B0HTVQNYYT"
 image: "https://m.media-amazon.com/images/I/41gzJQonOTL.jpg"
