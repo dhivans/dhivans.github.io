@@ -23,7 +23,7 @@ variants:
     price: "£4.99"
     url: "https://www.amazon.co.uk/dp/B0DLYTCS3J?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/41KhvYaLLqL.jpg"
-    stock: 434
+    stock: 435
     specs:
       size: "Half-size"
       piece_count: 1
