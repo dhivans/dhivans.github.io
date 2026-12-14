@@ -8,7 +8,7 @@ image: "https://m.media-amazon.com/images/I/51YBLCsi2UL.jpg"
 images:
   - "https://m.media-amazon.com/images/I/51k2M4lBgQL.jpg"
 featured: false
-sales_30d: 11
+sales_30d: 12
 badge: ""
 tags: ['potentiometer']
 specs:
@@ -31,7 +31,7 @@ variants:
     asin: "B0DRW2B5WH"
     price: "£4.00"
     url: "https://www.amazon.co.uk/dp/B0DRW2B5WH?tag=dhivanstech-20"
-    image: "https://m.media-amazon.com/images/I/41XjI08ifrL.jpg"
+    image: "https://m.media-amazon.com/images/I/41grPs30OeL.jpg"
     stock: 0
   - label: "1MOhm, 5"
     asin: "B0DRW4HBBG"
@@ -49,7 +49,7 @@ variants:
     asin: "B0DRW44YBP"
     price: "£4.00"
     url: "https://www.amazon.co.uk/dp/B0DRW44YBP?tag=dhivanstech-20"
-    image: "https://m.media-amazon.com/images/I/41XjI08ifrL.jpg"
+    image: "https://m.media-amazon.com/images/I/41grPs30OeL.jpg"
     stock: 0
   - label: "1kOhm, 5"
     asin: "B0DRW3WM61"
@@ -67,7 +67,7 @@ variants:
     asin: "B0DRW2WRDW"
     price: "£4.00"
     url: "https://www.amazon.co.uk/dp/B0DRW2WRDW?tag=dhivanstech-20"
-    image: "https://m.media-amazon.com/images/I/41XjI08ifrL.jpg"
+    image: "https://m.media-amazon.com/images/I/41grPs30OeL.jpg"
     stock: 0
   - label: "2kOhm, 5"
     asin: "B0DRW4Q7JM"
@@ -85,7 +85,7 @@ variants:
     asin: "B0DRW4FMHR"
     price: "£4.00"
     url: "https://www.amazon.co.uk/dp/B0DRW4FMHR?tag=dhivanstech-20"
-    image: "https://m.media-amazon.com/images/I/41XjI08ifrL.jpg"
+    image: "https://m.media-amazon.com/images/I/41grPs30OeL.jpg"
     stock: 0
   - label: "5kOhm, 5"
     asin: "B0DRW5TVDR"
@@ -103,8 +103,8 @@ variants:
     asin: "B0DRW2JCRV"
     price: "£4.32"
     url: "https://www.amazon.co.uk/dp/B0DRW2JCRV?tag=dhivanstech-20"
-    image: "https://m.media-amazon.com/images/I/41XjI08ifrL.jpg"
-    stock: 1
+    image: "https://m.media-amazon.com/images/I/41grPs30OeL.jpg"
+    stock: 0
   - label: "10kOhm, 5"
     asin: "B0DRW5CDSB"
     price: "£5.60"
@@ -121,7 +121,7 @@ variants:
     asin: "B0DRW3HS5K"
     price: "£4.00"
     url: "https://www.amazon.co.uk/dp/B0DRW3HS5K?tag=dhivanstech-20"
-    image: "https://m.media-amazon.com/images/I/41XjI08ifrL.jpg"
+    image: "https://m.media-amazon.com/images/I/41grPs30OeL.jpg"
     stock: 0
   - label: "20kOhm, 5"
     asin: "B0DRW2G8YJ"
@@ -139,7 +139,7 @@ variants:
     asin: "B0DRW3YF5Z"
     price: "£4.00"
     url: "https://www.amazon.co.uk/dp/B0DRW3YF5Z?tag=dhivanstech-20"
-    image: "https://m.media-amazon.com/images/I/41XjI08ifrL.jpg"
+    image: "https://m.media-amazon.com/images/I/41grPs30OeL.jpg"
     stock: 0
   - label: "50kOhm, 5"
     asin: "B0DRW267WK"
@@ -157,7 +157,7 @@ variants:
     asin: "B0DRW56DRR"
     price: "£4.00"
     url: "https://www.amazon.co.uk/dp/B0DRW56DRR?tag=dhivanstech-20"
-    image: "https://m.media-amazon.com/images/I/41XjI08ifrL.jpg"
+    image: "https://m.media-amazon.com/images/I/41grPs30OeL.jpg"
     stock: 0
   - label: "100kOhm, 5"
     asin: "B0DRW4141Z"
@@ -175,7 +175,7 @@ variants:
     asin: "B0DRW1QSFG"
     price: "£4.00"
     url: "https://www.amazon.co.uk/dp/B0DRW1QSFG?tag=dhivanstech-20"
-    image: "https://m.media-amazon.com/images/I/41XjI08ifrL.jpg"
+    image: "https://m.media-amazon.com/images/I/41grPs30OeL.jpg"
     stock: 0
   - label: "250kOhm, 5"
     asin: "B0DRW5D9NZ"
@@ -193,7 +193,7 @@ variants:
     asin: "B0DRW4K9QD"
     price: "£4.00"
     url: "https://www.amazon.co.uk/dp/B0DRW4K9QD?tag=dhivanstech-20"
-    image: "https://m.media-amazon.com/images/I/41XjI08ifrL.jpg"
+    image: "https://m.media-amazon.com/images/I/41grPs30OeL.jpg"
     stock: 0
   - label: "500kOhm, 5"
     asin: "B0DRW2C92Q"
