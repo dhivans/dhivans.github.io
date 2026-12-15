@@ -10,7 +10,7 @@ images:
   - "https://m.media-amazon.com/images/I/71+rErtoIKL.jpg"
   - "https://m.media-amazon.com/images/I/718B2YIjM4L.jpg"
 featured: false
-sales_30d: 43
+sales_30d: 45
 badge: ""
 tags: ['breadboard']
 related:
@@ -23,7 +23,7 @@ variants:
     price: "£4.99"
     url: "https://www.amazon.co.uk/dp/B0DLYTCS3J?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/41KhvYaLLqL.jpg"
-    stock: 433
+    stock: 431
     specs:
       size: "Half-size"
       piece_count: 1

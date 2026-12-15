@@ -11,7 +11,7 @@ images:
   - "https://m.media-amazon.com/images/I/61b3KoJ-rPL.jpg"
   - "https://m.media-amazon.com/images/I/61vxX+Eq3UL.jpg"
 featured: false
-sales_30d: 8
+sales_30d: 5
 badge: ""
 tags: []
 specs:

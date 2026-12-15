@@ -25,7 +25,7 @@ variants:
     price: "£10.99"
     url: "https://www.amazon.co.uk/dp/B0DJPZHZ1X?tag=dhivanstech-20"
     image: "https://m.media-amazon.com/images/I/41S73ibyWcL.jpg"
-    stock: 60
+    stock: 58
     specs:
       connectivity: "Wi-Fi 802.11 b/g/n (2.4GHz) + Bluetooth v4.2 (BR/EDR + BLE)"
       supply_voltage: "5V (USB) / 3.3V logic"

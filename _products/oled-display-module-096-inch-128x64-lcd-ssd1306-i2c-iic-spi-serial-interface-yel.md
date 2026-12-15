@@ -11,7 +11,7 @@ images:
   - "https://m.media-amazon.com/images/I/71wn+WhoHOL.jpg"
   - "https://m.media-amazon.com/images/I/71uvEkeAI6L.jpg"
 featured: false
-sales_30d: 14
+sales_30d: 12
 badge: ""
 tags: ['oled']
 specs:
