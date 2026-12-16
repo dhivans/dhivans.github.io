@@ -4,7 +4,7 @@ title: "Canvas Multimeter Carry Bag for UNI-T UT89X / UT89XD Digital Multimeter 
 description: "" # TODO: add description
 category: "test-equipment"
 price: "£8.99"
-stock: 0
+stock: 1
 amazon_url: "https://www.amazon.co.uk/dp/B0HT78BS2X?tag=dhivanstech-20"
 asin: "B0HT78BS2X"
 image: "https://m.media-amazon.com/images/I/31umyAvH-IL.jpg"

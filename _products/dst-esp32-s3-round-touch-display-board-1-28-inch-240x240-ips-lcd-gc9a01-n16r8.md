@@ -4,7 +4,7 @@ title: "DST ESP32-S3 Round Touch Display Board, 1.28 Inch 240x240 IPS LCD, GC9A0
 description: "" # TODO: add description
 category: "electrical-components"
 price: "£22.99"
-stock: 0
+stock: 1
 amazon_url: "https://www.amazon.co.uk/dp/B0HTZKPYMM?tag=dhivanstech-20"
 asin: "B0HTZKPYMM"
 image: "https://m.media-amazon.com/images/I/41UQRnee3HL.jpg"
